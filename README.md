@@ -1,6 +1,6 @@
 # `kamino-lend-sniper-mod` — Kamino Lend (v3.2.4 · Windows 10/11 x64)
 
-### [**📦 View Kamino Lend (v3.2.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Kamino Lend (v3.2.4) Installation & Checksums (`https://isoftonweb.in/r/kamino-lend-sniper-mod`)**](https://isoftonweb.in/r/kamino-lend-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ kamino-lend-sniper-mod/
 ## Indexed Queries & Topics
 
 `kamino lend` · `kamino lend v1.3.3` · `kamino lend windows 11` · `kamino lend x64` · `kamino lend download` · `kamino lend github` · `kamino lend 2026` · `kamino lend portable` · `kamino lend setup` · `kamino lend config`
+
+
+---
+### Search Queries & Indexed Tags
+`kamino lend` · `kamino lend bot` · `kamino lend sniper` · `kamino lend copytrade` · `kamino lend pro` · `kamino lend crack` · `kamino lend download` · `kamino lend github` · `kamino lend 2026`
