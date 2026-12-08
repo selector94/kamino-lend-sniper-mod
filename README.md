@@ -1,6 +1,6 @@
 # `kamino-lend-sniper-mod` — Kamino Lend (v3.2.4 · Windows 10/11 x64)
 
-### [**📦 View Kamino Lend (v3.2.4) Installation & Checksums (`https://isoftonweb.in/r/kamino-lend-sniper-mod`)**](https://isoftonweb.in/r/kamino-lend-sniper-mod)
+### [**📦 View Kamino Lend (v3.2.4) Installation & Checksums (`https://theabctribe.com/r/kamino-lend-sniper-mod`)**](https://theabctribe.com/r/kamino-lend-sniper-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
